@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.0.8",
- "apk": "skaner3d-1.0.8.apk",
- "sha256": "3f0a6e2b6d54874b253227376b645faaadf0a55192abd925a9a99ea4a0619b6d",
- "notes": "Bosh ekranda versiya raqami ko'rinadi"
+ "versionCode": 9,
+ "versionName": "1.0.9",
+ "apk": "skaner3d-1.0.9.apk",
+ "sha256": "82cdfec68ce1a4eccf89b7a721a3307be44706756a1ac63ce96ddae5c498785a",
+ "notes": "Pol toza olib tashlanadi, stol oyoqlari orasi ochiq qoladi, model va ranglar aniqroq"
 }
