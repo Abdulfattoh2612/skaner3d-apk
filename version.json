@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.0.9",
- "apk": "skaner3d-1.0.9.apk",
- "sha256": "82cdfec68ce1a4eccf89b7a721a3307be44706756a1ac63ce96ddae5c498785a",
- "notes": "Pol toza olib tashlanadi, stol oyoqlari orasi ochiq qoladi, model va ranglar aniqroq"
+ "versionCode": 10,
+ "versionName": "1.0.10",
+ "apk": "skaner3d-1.0.10.apk",
+ "sha256": "99d34d45f35f8ebc8b6e0f39001027278daf74e42dcd8b8217a03e45d1ba060a",
+ "notes": "Silliq, qorong'i va ingichka qismlar to'liqroq chiqadi. Yetishmagan tomonni ko'rsatadi, To'ldirish tugmasi qo'shildi"
 }
