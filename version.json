@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "versionName": "1.0.10",
- "apk": "skaner3d-1.0.10.apk",
- "sha256": "99d34d45f35f8ebc8b6e0f39001027278daf74e42dcd8b8217a03e45d1ba060a",
- "notes": "Silliq, qorong'i va ingichka qismlar to'liqroq chiqadi. Yetishmagan tomonni ko'rsatadi, To'ldirish tugmasi qo'shildi"
+ "versionCode": 11,
+ "versionName": "2.0.11",
+ "apk": "skaner3d-2.0.11.apk",
+ "sha256": "c044b87606960658912dfd5f0a2e0370325ab0a13a561848fd1c550550deeff8",
+ "notes": "Butunlay yangi versiya: sun'iy intellekt buyumni fondan ajratadi, kichik va qora buyumlar aniqroq chiqadi, teshiklar yopiladi. Yangi dizayn, 5 til, buyumni aylantirib skan qilish."
 }
